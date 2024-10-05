@@ -36,10 +36,6 @@ topic_model:
     min_topic_size: 6
     verbose: True
     calculate_probabilities: True
-
-retriever:
-    search_type: similarity
-    search_kwargs: {"k": 3}
     
 unwanted_sections_header:
     - references
@@ -134,3 +130,4 @@ phrase_mapping:
   large language models: "llm"
   large language model: "llm"
   language model: "llm"
+
